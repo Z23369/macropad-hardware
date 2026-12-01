@@ -2,6 +2,8 @@
 
 A two-layer KiCad PCB for a six-key macropad built around a Raspberry Pi Pico 2 WH. It has six Cherry MX switches, a rotary encoder with a push switch, and a 128 × 32 OLED. The v1.0 PCB was fabricated, assembled by hand, and tested.
 
+**Hardware-only repository:** Firmware source and precompiled UF2 files are not included. Builders must provide their own compatible firmware for the Pico 2 WH.
+
 ![Assembled Macropad v1.0 with six off-white keycap bases, a rotary knob, and a powered OLED](docs/images/macropad-v1-powered.webp)
 
 [KiCad project](hardware/board/) · [Schematic](docs/pcb-schematic.svg) · [Fabrication Gerbers](hardware/Board_v1.0_Gerbers.zip) · [Bill of materials](#bill-of-materials)
@@ -44,6 +46,14 @@ Quantities are for one assembled v1.0 board.
 | OLED SDA / SCL | GP16 / GP17 |
 
 The OLED socket `J1` carries **GND, 3V3, SDA, SCL** on pins 1–4. Check the display pin labels and cable wiring before powering the board. Route the cable so the display and its standoffs clear the header and wires.
+
+### Firmware and signal notes
+
+All six switch inputs (`GP0`–`GP5`) connect to **GND when pressed**, so configure them as **active-low inputs with pull-ups** (for example, the Pico's internal GPIO pull-ups). The encoder push button (`GP8`) is wired the same way. The encoder's quadrature signals are `GP6` (**A**) and `GP7` (**B**), with the encoder common terminal connected to **GND**; these inputs also need appropriate pull-ups and software debouncing/decoding.
+
+The OLED uses **I²C0** on `GP16` (**SDA**) and `GP17` (**SCL**) at **3.3 V**. The PCB does not specify the OLED's I²C address; check the connected display/module configuration or scan the I²C bus rather than assuming an address. Check whether the display module provides its own I²C pull-ups.
+
+These hardware notes describe electrical connections, not a supplied firmware implementation.
 
 Solder the Pico socket strips, OLED socket, switches, and encoder. Check the solder joints and test for a short between 3V3 and GND before installing and powering the Pico. [Assembly photo with the OLED off](docs/images/macropad-v1.webp)
 
