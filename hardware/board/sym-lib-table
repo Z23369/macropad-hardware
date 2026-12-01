@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "dk_Encoders") (type "Legacy") (uri "${KIPRJMOD}/dk_Encoders.lib") (options "") (descr ""))
+)

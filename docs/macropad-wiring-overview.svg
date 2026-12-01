@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Macropad wiring reference: Pico 2 WH connections to six keys, encoder, and OLED">
+<rect width="900" height="350" rx="20" fill="#f6f8fa"/>
+<rect x="304" y="42" width="284" height="266" rx="18" fill="#206c59" stroke="#124b3e" stroke-width="3"/>
+<text x="446" y="86" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="white">Pico 2 WH</text>
+<text x="446" y="111" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#e6f4ec">RP2350 · USB HID</text>
+<g font-family="Arial, sans-serif" font-size="18" fill="#222">
+<rect x="27" y="48" width="235" height="120" rx="13" fill="#fff" stroke="#9eb0bf" stroke-width="2"/>
+<text x="144" y="80" text-anchor="middle" font-weight="bold">Six MX switches</text><text x="144" y="111" text-anchor="middle">SW1–SW6</text><text x="144" y="141" text-anchor="middle" fill="#256c60">GP0–GP5</text>
+<rect x="27" y="202" width="235" height="106" rx="13" fill="#fff" stroke="#9eb0bf" stroke-width="2"/>
+<text x="144" y="232" text-anchor="middle" font-weight="bold">Rotary encoder</text><text x="144" y="259" text-anchor="middle">A/B: GP6, GP7</text><text x="144" y="286" text-anchor="middle">Press: GP8 (mute)</text>
+<rect x="631" y="78" width="243" height="178" rx="13" fill="#fff" stroke="#9eb0bf" stroke-width="2"/>
+<text x="752" y="110" text-anchor="middle" font-weight="bold">128×32 OLED</text><text x="752" y="135" text-anchor="middle">SSD1306 · I²C 0x3C</text>
+<text x="752" y="168" text-anchor="middle" fill="#256c60">SDA: GP16</text><text x="752" y="193" text-anchor="middle" fill="#256c60">SCL: GP17</text><text x="752" y="219" text-anchor="middle">3V3 + GND</text>
+</g><g stroke="#277a69" stroke-width="5" fill="none"><path d="M262 108 H304"/><path d="M262 254 H304"/><path d="M588 174 H631"/></g>
+<text x="450" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#57606a">Signal overview only · see schematic and pin table for full wiring</text>
+</svg>
