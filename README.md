@@ -12,9 +12,9 @@ A two-layer KiCad PCB for a six-key macropad built around a Raspberry Pi Pico 2 
 
 Clone or download the repository and open `hardware/board/board.kicad_pro` in KiCad 10. The encoder symbol and footprint are included alongside the project. Install KiCad’s standard libraries for the remaining symbols and footprints. Use the [Gerber and drill archive](hardware/Board_v1.0_Gerbers.zip) to order the v1.0 PCB.
 
-![KiCad layout of the Macropad PCB showing the Pico footprint on the left and the OLED header, encoder, and switch footprints on the right](docs/images/pcb-layout.png)
+![KiCad layout of the Macropad PCB showing both copper layers, the Pico footprint, the OLED header, the encoder, and six switch footprints](docs/images/pcb-layout.svg)
 
-From left to right, the top row is **SW1, SW3, SW5** and the bottom row is **SW2, SW4, SW6**. The OLED connector is **J1** and the rotary encoder is **S1**. [3D PCB render](docs/images/pcb-3d.webp)
+The plot shows front copper in red, back copper in blue, and front silkscreen in yellow. From left to right, the top row is **SW1, SW3, SW5** and the bottom row is **SW2, SW4, SW6**. The OLED connector is **J1** and the rotary encoder is **S1**. [3D PCB render](docs/images/pcb-3d.png)
 
 ## Bill of materials
 
@@ -55,7 +55,7 @@ The OLED uses **I²C0** on `GP16` (**SDA**) and `GP17` (**SCL**) at **3.3 V**. T
 
 These hardware notes describe electrical connections, not a supplied firmware implementation.
 
-Solder the Pico socket strips, OLED socket, switches, and encoder. Check the solder joints and test for a short between 3V3 and GND before installing and powering the Pico. [Assembly photo with the OLED off](docs/images/macropad-v1.webp)
+Solder the Pico socket strips, OLED socket, switches, and encoder. Check the solder joints and test for a short between 3V3 and GND before installing and powering the Pico. [Top-down assembly photo](docs/images/macropad-v1.jpg)
 
 ## License
 
