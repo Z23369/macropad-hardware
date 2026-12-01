@@ -1,6 +1,6 @@
 ### Digi-Key KiCad Library License
 
-The Digi-Key KiCad Library is licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode), with the following exception:
+The Digi-Key KiCad Library is licensed under the [Creative Commons CC-BY-SA 4.0 License](https://creativecommons.org/licenses/by-sa/4.0/legalcode) (also preserved locally in [CC-BY-SA-4.0.txt](CC-BY-SA-4.0.txt)), with the following exception:
 
 ---------
 
